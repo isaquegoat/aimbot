@@ -19,4 +19,4 @@ Um painel GUI moderno para cheats de Roblox, desenvolvido em Lua puro.
 3. Adicione um `README.md` com as instruções acima.
 
 ## 👤 Autor
-Desenvolvido por NoTrack AI.
+Desenvolvido por IsaqueDEV.
